@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.analytics.AnalyticsViewModel

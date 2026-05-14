@@ -1,0 +1,3 @@
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.analytics.AnalyticsViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.analytics.AnalyticsViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.benefit.BenefitGeneratorViewModel

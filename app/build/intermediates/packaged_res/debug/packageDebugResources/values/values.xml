@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550PaFtI6t9+u7hZeTfHwqNvacKhp1RbE6dBRGWynwMVX8XW8N1+UjFaq6GCJukT4qmpN2afb8sCjUigq0GuMwYXrFVee74bQgLHWGJwPmvmLHC69EH6kWr22ijx4OKXlSIx2xT1AsSHee70w5iDBiK4aph27yH3TxkXy9V89TDdexAcKk/cVHYNnDBapcavl7y0RiQ4biu8ymM8Ga/nmzhRKya6G0cGw8CAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VBER2a4QEAmFABPIhPK8kMIHJBgNVHSMEgcEwgb6AFI0cxb6VBER2a4QEAmFABPIhPK8koYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF9wIl+00HjWqNR+hHkb6S5KelGoVMC/anJJBcr+1fWb1PDHLwZvit+0sGlii3QOTPYQ5NOK11sCMiLIJbPNGVL1y6JRFPbI9Y3K4r3WK4P+EiPLBxLiwSIIpNB8JBJhkJEWyXNKpxh/MOUJb+5YqBLaUNnitvx/YF3FuKBYi8q2nL/hwJI3ZrPlvSe6YPGjrAzVLzmj5HEuCdRBZxz74P1BLmC/ZC7GGp+RDyIICVQnL7WW5ukJQAhMqLmKJHhF9LEuSjfWqBBgz9OBTDI7YsBQ20CVbivcMQTh9D0YCsb1aBbexmhvZDl9Y98rYj/d5mHIaeg8E6yGY=
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14teleB4pHYwdDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC0dvb2dsZSBJbmMuMRAwDgYDVQQLEwdBbmRyb2lkMRAwDgYDVQQDEwdBbmRyb2lkggkAwuaHRmRKMI0wDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEAlOUBGjKFCOK+UUB8MoMI5RI4ypC0F6oP0DVOqTfAm9rTRptSKAB7INfeFb9PW1OB/rv7tgfGD7IWd4dj+AhwhANW5PDYQ4wYK6fPKkJe/Hh0QMr1iST+vexKHLgEN2J5bMxQ4WA0MTcQHWg+7bbShLN7MXz3N/2RcfXrCCRU2EFbtnA3s4KGhSBfjRPv/rNNtqO48z4hMJeC2gKRJ/7qA8wL2u5y2bV0V5G10VNx7J24GQFGN5WdoUWUYHFBLJYjACOFScxhF/FryE7v+vEjJMTzioOzE1yT/Mg0/mmJO7OVnIVKLVz/2gaIeFSLJhB7U+MqFpBKPl+VZ2Kuw==
+        </item>
+    </string-array>
+    <color name="black">#000000</color>
+    <color name="earth_brown">#3E2723</color>
+    <color name="earth_cream">#FFF8F0</color>
+    <color name="earth_ochre">#E8A850</color>
+    <color name="terracotta_dark">#5D2A14</color>
+    <color name="terracotta_light">#FFE0C4</color>
+    <color name="terracotta_primary">#A45828</color>
+    <color name="white">#FFFFFF</color>
+    <string name="about">About</string>
+    <string name="add_first_product">Add your first clay product to get started</string>
+    <string name="add_product">Add Product</string>
+    <string name="ai_benefit_generator">AI Benefit Generator</string>
+    <string name="all">All</string>
+    <string name="analytics">Analytics</string>
+    <string name="api_key">API Key</string>
+    <string name="app_name">Kumbara-Kala</string>
+    <string name="app_name_kannada">ಕುಂಬಾರ-ಕಲಾ</string>
+    <string name="app_tagline">Artisan Stories, Digital Markets</string>
+    <string name="back">Back</string>
+    <string name="back_home">Back to Home</string>
+    <string name="benefit_english">Benefit (English)</string>
+    <string name="benefit_text">Benefit Text</string>
+    <string name="benefits_generated">AI Benefits Generated</string>
+    <string name="cache_cleared">Cache cleared successfully!</string>
+    <string name="cancel">Cancel</string>
+    <string name="cards">Cards</string>
+    <string name="cards_created">Cards Created</string>
+    <string name="cards_shared">Cards Shared</string>
+    <string name="cat_decor">Decor</string>
+    <string name="cat_lamps">Lamps</string>
+    <string name="cat_others">Others</string>
+    <string name="cat_pots">Pots</string>
+    <string name="cat_utensils">Utensils</string>
+    <string name="catalogue">Catalogue</string>
+    <string name="category">Category</string>
+    <string name="category_required">Please select a category</string>
+    <string name="choose_language">Choose Your Language</string>
+    <string name="choose_language_kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="continue_kn">ಮುಂದುವರಿಸಿ</string>
+    <string name="continue_text">Continue</string>
+    <string name="create_card">Create Card</string>
+    <string name="delete">Delete</string>
+    <string name="description">Description</string>
+    <string name="edit">Edit</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="english">English</string>
+    <string name="error">Error</string>
+    <string name="export">Export</string>
+    <string name="export_quality">Export Quality</string>
+    <string name="font_size">Font Size</string>
+    <string name="generate_ai_benefit">Generate AI Benefit</string>
+    <string name="generate_card">Generate Card</string>
+    <string name="generating">Generating…</string>
+    <string name="heritage_story">Your Heritage Story</string>
+    <string name="high">High</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="keep_creating">Keep creating!</string>
+    <string name="language">Language</string>
+    <string name="loading">Loading…</string>
+    <string name="maximum">Maximum</string>
+    <string name="name_required">Name is required</string>
+    <string name="name_required_product">Product name is required</string>
+    <string name="no_items">No items found</string>
+    <string name="no_products_yet">No products yet</string>
+    <string name="offline_mode">Offline — will use local benefit templates</string>
+    <string name="ok">OK</string>
+    <string name="phone_invalid">Enter valid phone number</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="photo_required">Please add a product photo</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="product_catalogue">Product Catalogue</string>
+    <string name="product_name">Product Name</string>
+    <string name="products">Products</string>
+    <string name="products_added">Products Added</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="recent_products">Recent Products</string>
+    <string name="regenerate">Regenerate</string>
+    <string name="retry">Retry</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="save_product">Save Product</string>
+    <string name="saved_cards">Saved Cards</string>
+    <string name="search_products">Search products…</string>
+    <string name="settings">Settings</string>
+    <string name="share_whatsapp">Share to WhatsApp</string>
+    <string name="shared">Shared</string>
+    <string name="splash_subtitle">ಕುಂಬಾರ-ಕಲಾ</string>
+    <string name="standard">Standard</string>
+    <string name="storage">Storage</string>
+    <string name="storage_used">Storage Used</string>
+    <string name="story_card_preview">Story Card Preview</string>
+    <string name="tap_add_photo">Tap to add product photo</string>
+    <string name="tell_about_yourself">Tell us about yourself</string>
+    <string name="template">Template</string>
+    <string name="text_position">Text Position</string>
+    <string name="track_journey">Track your digital marketing journey</string>
+    <string name="update_product">Update Product</string>
+    <string name="view_all">View All</string>
+    <string name="village">Village</string>
+    <string name="village_required">Village is required</string>
+    <string name="welcome_artisan">Welcome, Artisan!</string>
+    <string name="welcome_user">Welcome, %s</string>
+    <string name="years_experience">Years of Experience</string>
+    <string name="your_impact">Your Impact</string>
+    <string name="your_name">Your Name</string>
+    <style name="Theme.KumbaraKala" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/earth_cream</item>
+        <item name="android:navigationBarColor">@color/earth_cream</item>
+        <item name="android:windowBackground">@color/earth_cream</item>
+    </style>
+    <style name="Theme.KumbaraKala.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/terracotta_dark</item>
+        <item name="postSplashScreenTheme">@style/Theme.KumbaraKala</item>
+    </style>
+</resources>

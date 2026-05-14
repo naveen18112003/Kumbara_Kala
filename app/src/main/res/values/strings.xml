@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">Kumbara-Kala</string>
+    <string name="app_name_kannada">ಕುಂಬಾರ-ಕಲಾ</string>
+    <string name="app_tagline">Artisan Stories, Digital Markets</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitle">ಕುಂಬಾರ-ಕಲಾ</string>
+
+    <!-- Language -->
+    <string name="choose_language">Choose Your Language</string>
+    <string name="choose_language_kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="continue_text">Continue</string>
+    <string name="continue_kn">ಮುಂದುವರಿಸಿ</string>
+
+    <!-- Onboarding -->
+    <string name="welcome_artisan">Welcome, Artisan!</string>
+    <string name="tell_about_yourself">Tell us about yourself</string>
+    <string name="your_name">Your Name</string>
+    <string name="village">Village</string>
+    <string name="years_experience">Years of Experience</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="heritage_story">Your Heritage Story</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="name_required">Name is required</string>
+    <string name="village_required">Village is required</string>
+    <string name="phone_invalid">Enter valid phone number</string>
+
+    <!-- Home -->
+    <string name="welcome_user">Welcome, %s</string>
+    <string name="products">Products</string>
+    <string name="cards">Cards</string>
+    <string name="shared">Shared</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="catalogue">Catalogue</string>
+    <string name="saved_cards">Saved Cards</string>
+    <string name="analytics">Analytics</string>
+    <string name="recent_products">Recent Products</string>
+    <string name="view_all">View All</string>
+    <string name="no_products_yet">No products yet</string>
+    <string name="add_first_product">Add your first clay product to get started</string>
+
+    <!-- Product -->
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="category">Category</string>
+    <string name="description">Description</string>
+    <string name="tap_add_photo">Tap to add product photo</string>
+    <string name="save_product">Save Product</string>
+    <string name="update_product">Update Product</string>
+    <string name="name_required_product">Product name is required</string>
+    <string name="photo_required">Please add a product photo</string>
+    <string name="category_required">Please select a category</string>
+    <string name="product_catalogue">Product Catalogue</string>
+    <string name="search_products">Search products…</string>
+    <string name="all">All</string>
+
+    <!-- Categories -->
+    <string name="cat_pots">Pots</string>
+    <string name="cat_lamps">Lamps</string>
+    <string name="cat_utensils">Utensils</string>
+    <string name="cat_decor">Decor</string>
+    <string name="cat_others">Others</string>
+
+    <!-- Benefit -->
+    <string name="ai_benefit_generator">AI Benefit Generator</string>
+    <string name="generate_ai_benefit">Generate AI Benefit</string>
+    <string name="generating">Generating…</string>
+    <string name="cancel">Cancel</string>
+    <string name="benefit_english">Benefit (English)</string>
+    <string name="offline_mode">Offline — will use local benefit templates</string>
+    <string name="regenerate">Regenerate</string>
+    <string name="create_card">Create Card</string>
+
+    <!-- Card -->
+    <string name="story_card_preview">Story Card Preview</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="export">Export</string>
+    <string name="share_whatsapp">Share to WhatsApp</string>
+    <string name="back_home">Back to Home</string>
+    <string name="benefit_text">Benefit Text</string>
+    <string name="font_size">Font Size</string>
+    <string name="text_position">Text Position</string>
+    <string name="template">Template</string>
+    <string name="save_changes">Save Changes</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="export_quality">Export Quality</string>
+    <string name="standard">Standard</string>
+    <string name="high">High</string>
+    <string name="maximum">Maximum</string>
+    <string name="api_key">API Key</string>
+    <string name="storage">Storage</string>
+    <string name="storage_used">Storage Used</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="about">About</string>
+    <string name="cache_cleared">Cache cleared successfully!</string>
+    <string name="privacy_policy">Privacy Policy</string>
+
+    <!-- Analytics -->
+    <string name="your_impact">Your Impact</string>
+    <string name="track_journey">Track your digital marketing journey</string>
+    <string name="products_added">Products Added</string>
+    <string name="cards_created">Cards Created</string>
+    <string name="benefits_generated">AI Benefits Generated</string>
+    <string name="cards_shared">Cards Shared</string>
+    <string name="keep_creating">Keep creating!</string>
+
+    <!-- Common -->
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="generate_card">Generate Card</string>
+    <string name="loading">Loading…</string>
+    <string name="no_items">No items found</string>
+    <string name="back">Back</string>
+</resources>

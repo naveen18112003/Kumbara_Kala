@@ -1,0 +1,12 @@
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.analytics.AnalyticsViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.analytics.AnalyticsViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.benefit.BenefitGeneratorViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.benefit.BenefitGeneratorViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.card.CardViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.card.CardViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.catalogue.CatalogueViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.catalogue.CatalogueViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.language.LanguageViewModel
+-keep,allowobfuscation,allowshrinking class com.kumbara.kala.ui.screen.language.LanguageViewModel

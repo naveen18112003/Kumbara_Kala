@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="terracotta_primary">#A45828</color>
+    <color name="terracotta_dark">#5D2A14</color>
+    <color name="terracotta_light">#FFE0C4</color>
+    <color name="earth_cream">#FFF8F0</color>
+    <color name="earth_brown">#3E2723</color>
+    <color name="earth_ochre">#E8A850</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

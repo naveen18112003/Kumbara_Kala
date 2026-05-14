@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="product_images" path="product_images/" />
+    <files-path name="card_images" path="card_images/" />
+    <files-path name="exports" path="exports/" />
+    <cache-path name="image_cache" path="image_cache/" />
+    <cache-path name="thumbnails" path="thumbnails/" />
+</paths>
