@@ -434,9 +434,9 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## 👨‍💻 Author
 
-**Pritesh Keshri**
+**Naveen Kumar Yadav**
 
-- GitHub: [@keshripritesh](https://github.com/keshripritesh)
+- GitHub: [@https://github.com/naveen18112003](https://github.com/keshripritesh)
 
 ---
 
